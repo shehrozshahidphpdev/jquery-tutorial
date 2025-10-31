@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JQUERY css("property", "value")</title>
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+  <script src="jquery-min.js"></script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: sans-serif;
+      margin: auto;
+    }
+
+    h3 {
+      text-align: center;
+    }
+
+    .box {
+      padding: 20px;
+      margin: 20px;
+      height: auto;
+      width: 500px;
+    }
+
+    .group {
+      margin: 15px 0;
+    }
+
+    .highlight {
+      padding: 10px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h3>We are practicing inline css styles <span class="extra"> css("property", "value") </span></h3>
+  <div class="box">
+    <h2 class="box-heading">its a heading</h2>
+    <p>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      accusantium id veniam inventore ut, minima magnam! Quidem nostrum nobis quam pariatur, perspiciatis neque rem?
+      Lorem, ipt consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      accusantium id veniam inventore ut, minima magnam! Quidem nostrum nobis quam pariatur, perspiciatis neque rem?
+    </p>
+  </div>
+  <button class="add">click me to add css</button>
+  <script>
+    /*
+      css method for inline styling
+      css("property", "value");
+      for muliple styles 
+      css({"property-1":"val-1", "property-2":"val-2" ...........});
+    */
+
+    $(document).ready(function () {
+      $('.add').click(function () {
+        $('.box').css({ "border": "5px solid red", "background": "steelblue" });
+      })
+    })
+  </script>
+</body>
+
+</html>

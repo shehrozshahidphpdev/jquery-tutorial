@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JQUERY replacewith / replaceAll</title>
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+  <script src="jquery-min.js"></script>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: auto;
+    }
+
+    h3 {
+      text-align: center;
+      color: blue;
+    }
+
+    .box {
+      background: pink;
+      padding: 20px;
+      border: 1px solid red;
+      margin: 20px;
+      height: auto;
+      width: 500px;
+    }
+
+    .group {
+      margin: 15px 0;
+    }
+
+    .highlight {
+      background: steelblue;
+      color: black;
+      padding: 10px;
+    }
+
+    .box-heading {
+      color: red;
+    }
+
+    .extra {
+      background: steelblue;
+      padding: 10px;
+      color: white;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h3>We are practicing <span class="extra"> replaceWith() / replaceAll() </span></h3>
+  <div class="box">
+    <h2 class="box-heading">its a heading</h2>
+    <p class="first">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+    </p>
+    <p class="second">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+    </p>
+    <p class="third">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+    </p>
+  </div>
+  <button class="btn">Click Me</button>
+  <script>
+    /*
+      clone()
+    */
+    $(document).ready(function () {
+      $('.btn').click(function () {
+        $('.box p').replaceWith('<p> replaced text<p>');
+      });
+    });
+
+  </script>
+</body>
+
+</html>

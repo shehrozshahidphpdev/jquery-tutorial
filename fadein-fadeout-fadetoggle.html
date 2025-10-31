@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JQUERY wrapall, unwrapinner</title>
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+  <script src="jquery-min.js"></script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: sans-serif;
+      margin: auto;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .box {
+      padding: 20px;
+      margin: 20px;
+      height: auto;
+      width: 500px;
+      border: 10px solid black;
+      background: greenyellow;
+    }
+
+    .group {
+      margin: 15px 0;
+    }
+
+    .highlight {
+      padding: 10px;
+
+    }
+
+    .extra {
+      background: steelblue;
+      padding: 10px;
+      color: white;
+    }
+
+    .wrap-all {
+      border: 2px solid yellow;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h1> <span class="extra"> FadeIn(), FadeOut(), FadeToggle() </span></h1>
+  <div class="box">
+    <h2 class="box-heading">Test Box</h2>
+    <p class="paragraph lorem">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+    </p>
+  </div>
+  <div>
+    <button class="fadeOut">FadeOut</button>
+    <button class="fadeIn">FadeIn</button>
+    <button class="fadeToggle">FadeToggle</button>
+  </div>
+  <script>
+    $(document).ready(function () {
+      $('.fadeOut').on('click', function () {
+        $('.box').fadeOut();
+      });
+
+      $('.fadeIn').on('click', function () {
+        $('.box').fadeIn();
+      });
+
+      $('.fadeToggle').on('click', function () {
+        $('.box').fadeToggle();
+      });
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JQUERY css("property", "value")</title>
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+  <script src="jquery-min.js"></script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: sans-serif;
+      margin: auto;
+    }
+
+    h3 {
+      text-align: center;
+    }
+
+    .box {
+      padding: 20px;
+      margin: 20px;
+      height: auto;
+      width: 500px;
+      border: 5px solid red;
+    }
+
+    .group {
+      margin: 15px 0;
+    }
+
+    .highlight {
+      padding: 10px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h3>We are practicing <span class="extra"> ON / OFF </span></h3>
+  <div class="box">
+    <h2 class="box-heading">Click inside the box</h2>
+    <p>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      accusantium id veniam inventore ut, minima magnam! Quidem nostrum nobis quam pariatur, perspiciatis neque rem?
+      Lorem, ipt consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      accusantium id veniam inventore ut, minima magnam! Quidem nostrum nobis quam pariatur, perspiciatis neque rem?
+    </p>
+  </div>
+  <button class="btn">click me to off the events</button>
+  <script>
+    /*
+     on({}) to add multiple events;
+     off("1  2") to remove the events  
+     */
+    $(document).ready(function () {
+      // $('.box').on('click', function () {
+      //   $(this).css('background', 'steelblue');
+      // });
+      $('.box').on({
+        "click": function () {
+          $(this).css("background", "green");
+        },
+
+        "dblclick": function () {
+          $(this).css("background", "purple");
+        },
+
+        "mouseenter": function () {
+          $(this).css("background", "blue");
+        },
+
+        "mouseleave": function () {
+          $(this).css("background", "");
+        },
+      });
+
+      $('.btn').click(function () {
+        $('.box').off("mouseenter mouseleave");
+      });
+    });
+
+  </script>
+</body>
+
+</html>

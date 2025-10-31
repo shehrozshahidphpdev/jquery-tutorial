@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="jquery-min.js"></script>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+    }
+
+    span {
+      background: steelblue;
+      padding: 10px;
+      color: white;
+      font-size: 20px;
+    }
+
+    .box {
+      margin: 20px;
+      height: 200px;
+      width: 400px;
+      padding: 15px;
+      border: 5px solid black;
+      background: yellowgreen;
+      color: white;
+      position: relative;
+    }
+
+    h2 {
+      color: black;
+    }
+  </style>
+
+</head>
+
+<body>
+  <div class="container">
+    <div class="h1">Jquery <span> Position and offset Methods</span></div>
+    <div class="box">
+      <h2>Box</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non sequi veritatis fugiat saepe perferendis
+        obcaecati! Dolore provident aliquam sit sint ex, minima fuga magni est, beatae adipisci tempore excepturi ipsam.
+      </p>
+    </div>
+  </div>
+  <button class="position">Position</button>
+  <button class="offset">Offset</button>
+  <script>
+    $(document).ready(function () {
+      $('.position').click(function () {
+        const position = $('h2').position();
+        console.log("Top is: " + position.top + " Left is: " + position.left);
+      });
+      $('.offset').click(function () {
+        // const offset = $('h2').offset();
+        $('h2').offset({ top: 20 });
+        // console.log("Top is: " + offset.top + " Left is: " + offset.left);
+      });
+    });
+  </script>
+</body>
+
+</html>

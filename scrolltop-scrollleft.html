@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JQUERY wrapall, unwrapinner</title>
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+  <script src="jquery-min.js"></script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: sans-serif;
+      margin: auto;
+    }
+
+    h3 {
+      text-align: center;
+    }
+
+    .box {
+      padding: 20px;
+      margin: 20px;
+      height: auto;
+      width: 500px;
+      border: 10px solid black;
+      background: greenyellow;
+    }
+
+    .group {
+      margin: 15px 0;
+    }
+
+    .highlight {
+      padding: 10px;
+    }
+
+    .extra {
+      background: steelblue;
+      padding: 10px;
+    }
+
+    .wrap-all {
+      border: 2px solid yellow;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h3>We are practicing <span class="extra"> height(), width() Methods </span></h3>
+  <div class="box">
+    <h2 class="box-heading">heading</h2>
+    <p class="paragraph">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+    </p>
+  </div>
+  <div>
+    <button class="height">height</button>
+    <button class="width">width</button>
+  </div>
+  <script>
+    /* 
+    width()           → Returns or sets the element’s content width (no padding, border, or margin).
+    
+    height()          → Returns or sets the element’s content height (no padding, border, or margin).
+    
+    innerWidth()      → Includes padding but excludes border and margin.
+                        (content + padding)
+    
+    innerHeight()     → Includes padding but excludes border and margin.
+                        (content + padding)
+    
+    outerWidth()      → Includes padding + border, but excludes margin.
+                        (content + padding + border)
+    
+    outerHeight()     → Includes padding + border, but excludes margin.
+                        (content + padding + border)
+    
+    outerWidth(true)  → Includes padding + border + margin.
+                        (content + padding + border + margin)
+    
+    outerHeight(true) → Includes padding + border + margin.
+                        (content + padding + border + margin)
+    */
+
+    $(document).ready(function () {
+      $('.height').on('click', function () {
+        console.log($('.box').height());
+        console.log($('.box').innerHeight());
+        console.log($('.box').outerHeight());
+      });
+    });
+  </script>
+</body>
+
+</html>

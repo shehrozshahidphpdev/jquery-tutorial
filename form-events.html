@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JQUERY</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <style>
+    body {
+      font-family: sans-serif;
+    }
+
+    input {
+      margin-bottom: 20px;
+    }
+
+    select {
+      margin-bottom: 20px;
+    }
+  </style>
+
+</head>
+
+<body>
+  <h1>Form events</h1>
+  <div class="box" style="border: 1px solid red; padding: 20px;">
+  </div>
+  <form action="" id="studentForm">
+    <label for="name">Name</label>
+    <input type="text" name="name" id="name">
+    <br>
+
+    <label for="class">Class</label>
+    <input type="text" name="class" id="class">
+    <br>
+    <label for="class">Country</label>
+
+    <div class="">
+      <select name="country" id="country">
+        <option value="Pakistan" selected>Pakistan</option>
+        <option value="Saudia">Saudia</option>
+        <option value="Bangladesh">Bangladesh</option>
+        <option value="USA">USA</option>
+      </select>
+    </div>
+    <br>
+    <input type="submit" name="Save">
+  </form>
+  <script>
+    $(document).ready(function () {
+      $('#name, #class, #country').focus(function () {
+        $(this).css('background-color', 'red');
+      })
+      $('#name, #class, #country').blur(function () {
+        $(this).css('background-color', '');
+      })
+      $('#country').change(function () {
+        $(this).css('background-color', 'green');
+        let country = $(this).val();
+        console.log(country);
+        $('.box').html(country);
+      })
+      $('#studentForm').submit(function () {
+        alert('Form Submitted');
+      })
+    });
+  </script>
+</body>
+
+</html>

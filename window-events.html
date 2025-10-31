@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JQUERY</title>
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+  <script src="jquery-min.js"></script>
+  <style>
+    body {
+      font-family: sans-serif;
+    }
+
+    h3 {
+      text-align: center;
+      color: blue;
+    }
+
+    .box {
+      background: pink;
+      overflow: auto;
+      padding: 20px;
+      border: 1px solid red;
+      margin: 20px;
+      height: 100px;
+      width: 500px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h3>We are practicing jquery window events</h3>
+  <div class="box">
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+    accusantium id veniam inventore ut, minima magnam! Quidem nostrum nobis quam pariatur, perspiciatis neque rem?
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+    accusantium id veniam inventore ut, minima magnam! Quidem nostrum nobis quam pariatur, perspiciatis neque rem?
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+    accusantium id veniam inventore ut, minima magnam! Quidem nostrum nobis quam pariatur, perspiciatis neque rem?
+  </div>
+
+  <div class="main">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit a libero eaque nihil. Eum eveniet optio tempora
+    quia? Iusto numquam nihil tempora est reiciendis deleniti repellendus vitae eligendi mollitia praesentium?
+  </div>
+  <script>
+    $(document).ready(function () {
+      $(window).resize(function () {
+        console.log('you are scrolling the window');
+      });
+    });
+  </script>
+</body>
+
+</html>

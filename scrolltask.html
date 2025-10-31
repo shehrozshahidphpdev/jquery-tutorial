@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scroll Task</title>
+  <script src="jquery-min.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .scroll {
+      height: 50px;
+      width: fit-content;
+      background: red;
+      color: white;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      position: fixed;
+      bottom: 0;
+      right: 0;
+      margin: 20px;
+      visibility: hidden;
+    }
+
+    .show-scroll {
+      visibility: visible;
+    }
+  </style>
+</head>
+
+<body>
+  <p id="top">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quibusdam cupiditate, eveniet reiciendis eos
+    perferendis, tempora praesentium quaerat ipsam quasi laboriosam et nostrum architecto vitae voluptatem rem velit,
+    quo dolorem.
+  </p>
+  <div class="scroll">
+    <a href="#top">scroll top top</a>
+  </div>
+  <script>
+    $(document).ready(function () {
+      $(window).on('scroll', function () {
+        let scrollVal = $(window).scrollTop();
+        if (scrollVal > 500) {
+          $('.scroll').addClass('show-scroll');
+        } else {
+          $('.scroll').removeClass('show-scroll');
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

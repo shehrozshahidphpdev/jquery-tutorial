@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JQUERY get methods</title>
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+  <script src="jquery-min.js"></script>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: auto;
+    }
+
+    h3 {
+      text-align: center;
+      color: blue;
+    }
+
+    .box {
+      background: pink;
+      padding: 20px;
+      border: 1px solid red;
+      margin: 20px;
+      height: auto;
+      width: 500px;
+    }
+
+    .group {
+      margin: 15px 0;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h3>We are practicing jquery window events</h3>
+  <div class="box" aria-label="true">
+    <h2>its a heading</h2>
+    <p>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      accusantium id veniam inventore ut, minima magnam! Quidem nostrum nobis quam pariatur, perspiciatis neque rem?
+      Lorem, ipt consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      accusantium id veniam inventore ut, minima magnam! Quidem nostrum nobis quam pariatur, perspiciatis neque rem?
+    </p>
+  </div>
+
+  <h3> practice the get method </h3>
+
+  <form action="" id="form">
+    <div class="group">
+      <label for="">Name</label>
+      <input type="text" name="name" id="name" placeholder="enter name here">
+    </div>
+    <div class="group">
+      <label for="">Class</label>
+      <input type="text" name="class" id="class" placeholder="enter class here">
+    </div>
+    <div class="group">
+      <select name="" id="course">
+        <option value="" selected>select a course please</option>
+        <option value="maths">Maths</option>
+        <option value="physics">Physics</option>
+        <option value="english">English</option>
+      </select>
+    </div>
+    <div class="group">
+      <input type="radio" value="male" name="gender" id="gender"> <label for="">Male</label> <br>
+      <input type="radio" value="femlae" name="gender" id="gender"> <label for="">Female</label> <br>
+    </div>
+    <input type="submit">
+  </form>
+
+  <script>
+    /* 
+      set methods :
+      html ()
+      text()
+      val()
+      attr()
+    */
+    $(document).ready(function () {
+      // const text = $('.box p').text();
+      // const rawhtml = $('body').html();
+      // const attr = $('.box').attr('aria-label');
+      // console.log(attr);
+      $('#form').submit(function () {
+        const name = $('#name').val();
+        const className = $('#class').val();
+        const course = $('#course').val();
+        const gender = $('#gender').val();
+        alert("Name is: " + name + " Class is: " + className + " course is: " + course + " gender is: " + gender);
+      });
+    });
+  </script>
+</body>
+
+</html>

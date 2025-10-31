@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JQUERY add / remove class</title>
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+  <script src="jquery-min.js"></script>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: auto;
+    }
+
+    h3 {
+      text-align: center;
+      color: blue;
+    }
+
+    .box {
+      background: pink;
+      padding: 20px;
+      border: 1px solid red;
+      margin: 20px;
+      height: auto;
+      width: 500px;
+    }
+
+    .group {
+      margin: 15px 0;
+    }
+
+    .highlight {
+      background: steelblue;
+      color: black;
+      padding: 10px;
+    }
+
+    .box-heading {
+      color: red;
+    }
+
+    .play {
+      color: magenta;
+      display: none;
+    }
+
+    .showPlay {
+      display: block;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h3>We are practicing <span class="extra"> add / remove class </span></h3>
+  <div class="box">
+    <h2 class="box-heading">its a heading</h2>
+    <p>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      accusantium id veniam inventore ut, minima magnam! Quidem nostrum nobis quam pariatur, perspiciatis neque rem?
+      Lorem, ipt consectetur adipisicing elit. Velit quia temporibus beatae, est commodi corporis
+      accusantium id veniam inventore ut, minima magnam! Quidem nostrum nobis quam pariatur, perspiciatis neque rem?
+    </p>
+  </div>
+  <h2 class="play">Play With Me</h2>
+  <button class="add">Add CLass</button>
+  <button class="remove">Remove CLass</button>
+  <button class="toggle">Toggle CLass</button>
+  <script>
+    /*
+      add / remoce class
+      addclas()
+      removeClas()
+      toggleClass()
+    */
+    $(document).ready(function () {
+      $('.add').click(function () {
+        $('.extra').addClass("highlight");
+      })
+
+      $('.remove').click(function () {
+        $('.box-heading').removeClass("box-heading");
+      })
+
+      $('.toggle').click(function () {
+        $('.play').toggleClass("showPlay");
+      })
+    })
+
+  </script>
+</body>
+
+</html>
